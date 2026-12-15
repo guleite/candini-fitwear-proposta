@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candini Fitwear | Moda fitness feminina</title>
+<meta name="description" content="Moda fitness feminina com produção própria em Goiânia. Conjuntos, leggings, macaquinhos e macacões com compressão na medida e caimento que acompanha você do treino ao dia a dia.">
+<meta name="theme-color" content="#310775">
+<link rel="icon" href="img/logo-candini-320.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Barra de avisos -->
+<div class="topbar" aria-label="Avisos da loja">
+  <div class="topbar-rotator" data-rotator>
+    <p class="is-on">Envio para todo o Brasil</p>
+    <p>Atendimento no WhatsApp de segunda a sábado</p>
+    <p>Revenda com descontos a partir de 45%</p>
+  </div>
+</div>
+
+<!-- Cabeçalho -->
+<header class="header" data-header>
+  <div class="header-in">
+    <button class="icon-btn menu-btn" aria-label="Abrir menu" aria-expanded="false" data-menu-open>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav nav-left" aria-label="Categorias">
+      <a href="#pecas">Conjuntos</a>
+      <a href="#pecas">Macaquinhos</a>
+      <a href="#pulse">Pulse</a>
+      <a href="#revenda">Revenda</a>
+    </nav>
+    <a class="logo" href="#topo" aria-label="Candini Fitwear, início">
+      <img src="img/logo.png" alt="Candini" width="175" height="53">
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Buscar" data-search-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      </button>
+      <a class="icon-btn hide-sm" href="#lojas" aria-label="Nossas lojas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      </a>
+      <button class="icon-btn cart-btn" aria-label="Abrir sacola" data-cart-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="drawer drawer-left" data-menu hidden>
+  <div class="drawer-backdrop" data-menu-close></div>
+  <nav class="drawer-panel" aria-label="Menu">
+    <button class="icon-btn drawer-x" aria-label="Fechar menu" data-menu-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <a href="#lancamentos" data-menu-close>Lançamentos</a>
+    <a href="#pecas" data-menu-close>Conjuntos e peças</a>
+    <a href="#pulse" data-menu-close>Coleção Pulse</a>
+    <a href="#cores" data-menu-close>Cartela de cores</a>
+    <a href="#medidas" data-menu-close>Guia de medidas</a>
+    <a href="#revenda" data-menu-close>Quero revender</a>
+    <a href="#lojas" data-menu-close>Nossas lojas</a>
+    <button class="btn btn-solid" data-open-form data-menu-close>Falar no WhatsApp</button>
+  </nav>
+</div>
+
+<!-- Busca -->
+<div class="search" data-search hidden>
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-label="Buscar produtos">
+    <label for="searchInput" class="sr-only">Buscar</label>
+    <input id="searchInput" type="search" placeholder="Buscar conjunto, legging, cor…" autocomplete="off">
+    <ul class="search-results" data-search-results></ul>
+    <button class="icon-btn search-x" aria-label="Fechar busca" data-search-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO elástico -->
+<section class="hero" id="topo" data-hero>
+  <div class="hero-copy">
+    <p class="hero-lead">Moda fitness feminina com produção própria, de Goiânia para todo o Brasil.</p>
+    <h1 class="stretch-title" data-stretch>
+      <span>Vista o</span>
+      <span>movimento.</span>
+    </h1>
+    <p class="hero-text">Tecidos exclusivos, compressão na medida e um caimento que acompanha você do treino ao resto do dia.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid" href="#lancamentos">Ver lançamentos</a>
+      <button class="btn btn-line" data-open-form>Falar no WhatsApp</button>
+    </div>
+  </div>
+  <div class="hero-slices" data-slices aria-label="Looks Candini">
+    <figure class="slice"><img src="img/p4.webp" alt="Conjunto Athletic Pulse Motion na cor Sensuale, detalhe do cós com jacquard Candini"></figure>
+    <figure class="slice"><img src="img/atacado-moda-fitness-feminina-candini-1200.webp" alt="Duas modelos com macacões Candini pretos"></figure>
+    <figure class="slice"><img src="img/hero-m-900.webp" alt="Modelo com top e short Candini pretos e bolsa"></figure>
+    <figure class="slice"><img src="img/p14.webp" alt="Conjunto Brasil verde fotografado em um terraço"></figure>
+    <p class="hero-hint" aria-hidden="true"><span class="hint-dot"></span>Passe o cursor nas fotos para esticar</p>
+  </div>
+</section>
+
+<!-- Cós com jacquard -->
+<div class="waistband" aria-hidden="true">
+  <div class="wb-track">
+    <span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span>
+    <span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span><span>CANDINI</span>
+  </div>
+</div>
+
+<!-- Categorias -->
+<section class="cats" id="pecas">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="sec-title">Encontre a sua peça</h2>
+      <p class="sec-sub">Seis famílias, todas costuradas na nossa produção. Passe por cada uma para ver.</p>
+    </header>
+    <ul class="cat-list" data-cat-list>
+      <li><a href="#lancamentos" data-filter-go="todos" data-img="img/conjunto-legging-fitness-feminino-atacado-candini-720.webp">
+        <img class="cat-thumb" src="img/conjunto-legging-fitness-feminino-atacado-candini-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Conjuntos com calça</span><span class="cat-meta">a partir de R$ 239,90</span></a></li>
+      <li><a href="#lancamentos" data-filter-go="todos" data-img="img/conjuntos-short-720.webp">
+        <img class="cat-thumb" src="img/conjuntos-short-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Conjuntos com short</span><span class="cat-meta">a partir de R$ 219,90</span></a></li>
+      <li><a href="#lancamentos" data-filter-go="todos" data-img="img/macaquinhos-720.webp">
+        <img class="cat-thumb" src="img/macaquinhos-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Macaquinhos</span><span class="cat-meta">a partir de R$ 219,90</span></a></li>
+      <li><a href="#lancamentos" data-filter-go="todos" data-img="img/macacao-fitness-feminino-atacado-candini-720.webp">
+        <img class="cat-thumb" src="img/macacao-fitness-feminino-atacado-candini-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Macacões</span><span class="cat-meta">a partir de R$ 309,90</span></a></li>
+      <li><a href="#lancamentos" data-filter-go="todos" data-img="img/blusas-720.webp">
+        <img class="cat-thumb" src="img/blusas-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Blusas e jaquetas</span><span class="cat-meta">a partir de R$ 199,90</span></a></li>
+      <li><a href="#lojas" data-img="img/acessorios-fitness-bolsa-atacado-candini-720.webp">
+        <img class="cat-thumb" src="img/acessorios-fitness-bolsa-atacado-candini-720.webp" alt="" loading="lazy">
+        <span class="cat-name">Acessórios</span><span class="cat-meta">bolsas e complementos</span></a></li>
+    </ul>
+  </div>
+  <div class="cat-float" data-cat-float aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- Lançamentos -->
+<section class="shelf" id="lancamentos">
+  <div class="wrap">
+    <header class="sec-head shelf-head">
+      <div>
+        <h2 class="sec-title">Lançamentos</h2>
+        <p class="sec-sub">Filtre pelo momento do seu dia.</p>
+      </div>
+      <div class="chips" role="tablist" aria-label="Filtrar lançamentos" data-chips>
+        <button role="tab" aria-selected="true" data-filter="todos">Todos</button>
+        <button role="tab" aria-selected="false" data-filter="treino">Treino</button>
+        <button role="tab" aria-selected="false" data-filter="corrida">Corrida</button>
+        <button role="tab" aria-selected="false" data-filter="diaadia">Dia a dia</button>
+      </div>
+    </header>
+    <div class="grid" data-grid></div>
+  </div>
+</section>
+
+<!-- Coleção Pulse -->
+<section class="pulse" id="pulse" data-pulse>
+  <div class="pulse-sticky">
+    <div class="pulse-intro">
+      <p class="pulse-tag">Coleção Pulse, linha de corrida</p>
+      <h2 class="pulse-title">Pronta<br>para correr.</h2>
+      <p class="pulse-text">Tecido leve, cós firme e recortes que deixam o corpo respirar no quilômetro dez.</p>
+    </div>
+    <div class="pulse-track" data-pulse-track></div>
+  </div>
+</section>
+
+<!-- Sinta o tecido -->
+<section class="fabric" id="tecido">
+  <div class="wrap fabric-in">
+    <div class="fabric-stage" data-loupe>
+      <img src="img/caimento-perfeito-legging-fitness-feminina-candini-900.webp" alt="Legging Candini bege vestida em frente à loja do Setor Marista" data-fabric-img>
+      <div class="loupe" data-loupe-lens aria-hidden="true"></div>
+      <p class="loupe-hint" aria-hidden="true">Aproxime o cursor para ver o tecido de perto</p>
+    </div>
+    <div class="fabric-copy">
+      <h2 class="sec-title">O que a sua pele percebe primeiro</h2>
+      <p class="sec-sub">Quem veste Candini sente a diferença no primeiro toque. Escolha um atributo para ver a peça que melhor o traduz.</p>
+      <div class="fabric-tabs" role="tablist" aria-label="Atributos do tecido" data-fabric-tabs>
+        <button role="tab" aria-selected="true" data-src="img/caimento-perfeito-legging-fitness-feminina-candini-900.webp" data-alt="Legging Candini bege vestida em frente à loja">
+          <strong>Caimento perfeito</strong><span>Veste bem e valoriza o corpo, do treino ao dia a dia.</span></button>
+        <button role="tab" aria-selected="false" data-src="img/alta-compressao-short-fitness-feminino-candini-900.webp" data-alt="Modelo correndo à beira-mar com macaquinho azul de compressão">
+          <strong>Alta compressão</strong><span>Modela, sustenta e firma em cada movimento.</span></button>
+        <button role="tab" aria-selected="false" data-src="img/conforto-legging-fitness-feminina-candini-900.webp" data-alt="Modelo em postura de yoga com legging vermelha">
+          <strong>Conforto o dia todo</strong><span>Elasticidade na medida certa, sem apertar onde não deve.</span></button>
+        <button role="tab" aria-selected="false" data-src="img/pecas-atemporais-macacao-fitness-feminino-candini-900.webp" data-alt="Duas mulheres com macacões Candini vinho">
+          <strong>Peças atemporais</strong><span>Modelos que continuam bonitos coleção após coleção.</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cartela de cores -->
+<section class="colors" id="cores">
+  <div class="wrap colors-in">
+    <div class="colors-copy">
+      <h2 class="sec-title">Cores com nome próprio</h2>
+      <p class="sec-sub">Ballerina, Atlantis, Sensuale. Cada tom da Candini nasce com personalidade. Toque em uma cor para vesti-la.</p>
+      <div class="swatches" role="radiogroup" aria-label="Escolha uma cor" data-swatches></div>
+      <div class="color-info" aria-live="polite">
+        <p class="color-name" data-color-name>Ballerina</p>
+        <p class="color-piece" data-color-piece>Conjunto Melissa</p>
+        <button class="btn btn-solid" data-color-add>Adicionar à sacola</button>
+      </div>
+    </div>
+    <div class="colors-stage" data-color-stage>
+      <img class="color-img is-front" src="img/p15.webp" alt="Conjunto Melissa na cor Ballerina">
+      <img class="color-img" src="img/p15.webp" alt="" aria-hidden="true">
+    </div>
+  </div>
+</section>
+
+<!-- Guia de medidas -->
+<section class="sizes" id="medidas">
+  <div class="wrap sizes-in">
+    <div class="sizes-copy">
+      <h2 class="sec-title">Qual é o seu tamanho?</h2>
+      <p class="sec-sub">Ajuste as três medidas e a gente sugere o tamanho ideal. Fita métrica rente ao corpo, sem apertar.</p>
+      <div class="ranges">
+        <label class="range"><span>Busto <output data-out="busto">88 cm</output></span>
+          <input type="range" min="76" max="112" value="88" data-measure="busto"></label>
+        <label class="range"><span>Cintura <output data-out="cintura">70 cm</output></span>
+          <input type="range" min="56" max="92" value="70" data-measure="cintura"></label>
+        <label class="range"><span>Quadril <output data-out="quadril">98 cm</output></span>
+          <input type="range" min="84" max="120" value="98" data-measure="quadril"></label>
+      </div>
+    </div>
+    <div class="size-result" aria-live="polite">
+      <p class="size-label">Sugerimos</p>
+      <p class="size-letter" data-size>M</p>
+      <p class="size-note" data-size-note>Se preferir mais compressão, experimente um tamanho abaixo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Revenda -->
+<section class="resale" id="revenda">
+  <div class="wrap">
+    <div class="resale-top">
+      <div>
+        <h2 class="resale-title">Revenda Candini</h2>
+        <p class="resale-sub">Produto que gira sem precisar de promoção, consultora acompanhando você e material de divulgação pronto. Simule quanto um pedido pode render.</p>
+      </div>
+    </div>
+    <div class="calc">
+      <div class="calc-input">
+        <label for="calcRange">Valor do seu pedido</label>
+        <p class="calc-value" data-calc-order>R$ 3.000</p>
+        <input id="calcRange" type="range" min="1500" max="15000" step="500" value="3000" data-calc>
+        <p class="calc-scale"><span>R$ 1.500</span><span>R$ 15.000</span></p>
+      </div>
+      <dl class="calc-out">
+        <div><dt>Valor de venda no varejo</dt><dd data-calc-retail>R$ 5.455</dd></div>
+        <div class="calc-profit"><dt>Lucro bruto estimado</dt><dd data-calc-profit>R$ 2.455</dd></div>
+      </dl>
+      <p class="calc-note">Cálculo com o desconto mínimo de 45% sobre o preço de varejo. Algumas peças têm desconto maior.</p>
+    </div>
+    <ul class="terms">
+      <li><strong>Pedido mínimo de R$ 1.500</strong><span>Em qualquer combinação, ou 10 peças em pedidos só de blusas.</span></li>
+      <li><strong>Grade do seu jeito</strong><span>Você escolhe modelos, cores e tamanhos.</span></li>
+      <li><strong>Sem CNPJ</strong><span>Dá para comprar como pessoa física.</span></li>
+      <li><strong>Envio para todo o Brasil</strong><span>Transportadoras parceiras ou frete combinado, como excursões.</span></li>
+      <li><strong>Pix ou cartão</strong><span>Cartão de crédito com acréscimo.</span></li>
+      <li><strong>Troca por nossa conta</strong><span>Em caso de defeito ou envio errado.</span></li>
+    </ul>
+    <div class="resale-cta">
+      <button class="btn btn-light" data-open-form data-profile="revenda">Quero revender</button>
+      <p>Uma consultora envia o catálogo com preços de atacado no seu WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section class="voices">
+  <div class="wrap voices-in">
+    <div class="voices-copy">
+      <h2 class="sec-title">Quem revende, recomenda</h2>
+      <p class="sec-sub">Lojistas de norte a sul já vendem Candini. Arraste o cartão para ler o próximo.</p>
+      <div class="voices-nav">
+        <button class="btn btn-line" data-deck-next>Próximo depoimento</button>
+      </div>
+    </div>
+    <div class="deck" data-deck aria-live="polite">
+      <blockquote class="card-q"><p>Nós amamos muito revender Candini. Vale muito a pena! São peças de qualidade e as nossas clientes amam.</p><cite>@mada_modapraiac</cite></blockquote>
+      <blockquote class="card-q"><p>Não estou falando só da qualidade incrível, mas de todo o cuidado com que nós, revendedoras, somos tratadas em cada pedido.</p><cite>@classea.fitness</cite></blockquote>
+      <blockquote class="card-q"><p>Minha sócia tinha roupas da Candini de 2, 3 anos que continuam novas. Quando surgiu a oportunidade de revender, abraçamos.</p><cite>@demendoncaaa</cite></blockquote>
+      <blockquote class="card-q"><p>Peças atemporais, qualidade impecável e a modelagem, então, nem se fala. Estou espalhando a Candini por onde passo aqui no MT.</p><cite>@useelo.fit</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- Lojas -->
+<section class="stores" id="lojas">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="sec-title">Venha provar em Goiânia</h2>
+      <p class="sec-sub">Duas lojas físicas: uma para você, outra para quem revende.</p>
+    </header>
+    <div class="store-row">
+      <article class="store">
+        <img src="img/loja-candini-fitwear-setor-marista-goiania-1200.webp" alt="Fachada branca da loja Candini no Setor Marista" loading="lazy">
+        <div class="store-txt">
+          <h3>Setor Marista</h3>
+          <p class="store-kind">Loja de varejo</p>
+          <p>R. 1136, 146, Qd. 240 Lt. 12, Loja 03, Setor Marista, Goiânia-GO</p>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&query=Candini+Fitwear+Setor+Marista+Goi%C3%A2nia" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </article>
+      <article class="store">
+        <img src="img/loja-candini-fitwear-mega-moda-park-goiania-1200.webp" alt="Interior da loja de atacado Candini no Mega Moda Park, com luz roxa" loading="lazy">
+        <div class="store-txt">
+          <h3>Mega Moda Park</h3>
+          <p class="store-kind">Atacado presencial</p>
+          <p>Av. Independência, 3302, Loja 1201, Setor Central, Goiânia-GO</p>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&query=Mega+Moda+Park+Goi%C3%A2nia" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Instagram -->
+<section class="insta">
+  <div class="wrap">
+    <header class="sec-head insta-head">
+      <h2 class="sec-title">38 mil pessoas treinam com a gente no Instagram</h2>
+      <a class="btn btn-line" href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener">Seguir @usecandini</a>
+    </header>
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/p5.webp" alt="Macaquinho Pulse Run de costas" loading="lazy"></a>
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/p2.webp" alt="Macacão Helena na cor Castanho" loading="lazy"></a>
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/macacao-fitness-feminino-atacado-candini-720.webp" alt="Macacão marrom em pose agachada" loading="lazy"></a>
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/p7.webp" alt="Jaqueta Pulse Wind" loading="lazy"></a>
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/blusas-720.webp" alt="Blusa verde-limão com short" loading="lazy"></a>
+      <a href="https://www.instagram.com/usecandini/" target="_blank" rel="noopener"><img src="img/p3.webp" alt="Conjunto Atlantis de costas" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="news">
+  <div class="wrap news-in">
+    <h2 class="news-title" data-stretch-soft>Seja a primeira a saber</h2>
+    <p>Lançamentos, promoções e bastidores direto no seu e-mail.</p>
+    <form class="news-form" data-news>
+      <label for="newsMail" class="sr-only">Seu e-mail</label>
+      <input id="newsMail" type="email" placeholder="Seu melhor e-mail" required>
+      <button class="btn btn-solid" type="submit">Quero receber</button>
+    </form>
+    <p class="news-ok" data-news-ok hidden>Pronto, você está na lista.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="f-brand">
+      <img src="img/logo.png" alt="Candini" width="150" height="45">
+      <p>Moda fitness feminina com produção própria desde 2022.</p>
+    </div>
+    <div class="f-col">
+      <h3>Atendimento</h3>
+      <p>WhatsApp (62) 9366-8617</p>
+      <p>sac@candinifitwear.com.br</p>
+      <p>Segunda a sexta, 9h às 18h<br>Sábado, 8h às 13h</p>
+    </div>
+    <div class="f-col">
+      <h3>Ajuda</h3>
+      <a href="#medidas">Guia de medidas</a>
+      <a href="#lojas">Nossas lojas</a>
+      <a href="#revenda">Seja revendedora</a>
+      <button class="f-link" data-open-form>Fale conosco</button>
+    </div>
+    <div class="f-col">
+      <h3>Pagamento</h3>
+      <ul class="pay">
+        <li>Pix</li><li>Visa</li><li>Mastercard</li><li>Elo</li><li>Boleto</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap f-legal">
+    <p>© 2026 Candini Fitwear. CANDINI ECOMMERCE LTDA, CNPJ 68.379.008/0001-44</p>
+    <p>Proposta de loja Nuvemshop, tema Ipanema, por Concept Agência</p>
+  </div>
+</footer>
+
+<!-- Botão flutuante de WhatsApp -->
+<button class="wa-float" data-open-form aria-label="Falar com a Candini no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>Fale com a gente</span>
+</button>
+
+<!-- Sacola -->
+<div class="drawer drawer-right" data-cart hidden>
+  <div class="drawer-backdrop" data-cart-close></div>
+  <aside class="drawer-panel cart-panel" aria-label="Sacola">
+    <div class="cart-head">
+      <h2>Sua sacola</h2>
+      <button class="icon-btn" aria-label="Fechar sacola" data-cart-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cart-items" data-cart-items></ul>
+    <p class="cart-empty" data-cart-empty>Sua sacola está vazia. Que tal começar pelos lançamentos?</p>
+    <div class="cart-foot">
+      <p class="cart-total"><span>Subtotal</span><strong data-cart-total>R$ 0,00</strong></p>
+      <p class="cart-inst" data-cart-inst></p>
+      <button class="btn btn-solid btn-block" data-checkout>Finalizar compra</button>
+      <p class="cart-demo" data-cart-demo hidden>Nesta proposta, o botão abre o checkout transparente da Nuvemshop.</p>
+    </div>
+  </aside>
+</div>
+
+<!-- Formulário de qualificação: anéis de treino -->
+<div class="quiz" data-quiz hidden>
+  <div class="quiz-backdrop" data-quiz-close></div>
+  <div class="quiz-panel" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+    <button class="icon-btn quiz-x" aria-label="Fechar formulário" data-quiz-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+
+    <aside class="rings" aria-hidden="true">
+      <svg class="rings-svg" viewBox="0 0 220 220">
+        <g class="ring-tracks">
+          <circle cx="110" cy="110" r="96"/><circle cx="110" cy="110" r="78"/><circle cx="110" cy="110" r="60"/><circle cx="110" cy="110" r="42"/>
+        </g>
+        <g class="ring-bars">
+          <circle class="rb rb1" cx="110" cy="110" r="96" pathLength="100"/>
+          <circle class="rb rb2" cx="110" cy="110" r="78" pathLength="100"/>
+          <circle class="rb rb3" cx="110" cy="110" r="60" pathLength="100"/>
+          <circle class="rb rb4" cx="110" cy="110" r="42" pathLength="100"/>
+        </g>
+        <path class="ring-check" d="M94 111l11 11 22-24" pathLength="100"/>
+      </svg>
+      <div class="rings-meta">
+        <p class="rings-phase" data-phase>Aquecimento</p>
+        <p class="rings-step" data-phase-step>Etapa 1 de 4</p>
+      </div>
+    </aside>
+
+    <div class="quiz-body">
+      <form data-quiz-form novalidate>
+        <!-- Etapa 1 -->
+        <fieldset class="q-step is-on" data-step="1">
+          <legend id="quizTitle" class="q-title">Como a Candini pode te ajudar hoje?</legend>
+          <div class="q-options q-big">
+            <label class="opt"><input type="radio" name="perfil" value="cliente"><span class="opt-in"><strong>Quero comprar para mim</strong><small>Ajuda com peças, cores e tamanhos</small></span></label>
+            <label class="opt"><input type="radio" name="perfil" value="revenda"><span class="opt-in"><strong>Quero revender Candini</strong><small>Catálogo com preços de atacado</small></span></label>
+            <label class="opt"><input type="radio" name="perfil" value="pedido"><span class="opt-in"><strong>Já comprei e tenho uma dúvida</strong><small>Trocas, entrega ou acompanhamento</small></span></label>
+          </div>
+        </fieldset>
+
+        <!-- Etapa 2: varia conforme o perfil -->
+        <fieldset class="q-step" data-step="2" data-branch="cliente">
+          <legend class="q-title">O que te move?</legend>
+          <p class="q-help">Escolha quantas quiser.</p>
+          <div class="q-options q-chips">
+            <label class="opt"><input type="checkbox" name="move" value="Musculação"><span class="opt-in">Musculação</span></label>
+            <label class="opt"><input type="checkbox" name="move" value="Corrida"><span class="opt-in">Corrida</span></label>
+            <label class="opt"><input type="checkbox" name="move" value="Yoga e pilates"><span class="opt-in">Yoga e pilates</span></label>
+            <label class="opt"><input type="checkbox" name="move" value="Dança e funcional"><span class="opt-in">Dança e funcional</span></label>
+            <label class="opt"><input type="checkbox" name="move" value="Dia a dia"><span class="opt-in">Dia a dia</span></label>
+          </div>
+          <p class="q-error" data-error></p>
+        </fieldset>
+        <fieldset class="q-step" data-step="2" data-branch="revenda">
+          <legend class="q-title">Onde você vende hoje?</legend>
+          <div class="q-options q-big">
+            <label class="opt"><input type="radio" name="canal" value="Loja física"><span class="opt-in"><strong>Loja física</strong></span></label>
+            <label class="opt"><input type="radio" name="canal" value="Loja online"><span class="opt-in"><strong>Loja online</strong></span></label>
+            <label class="opt"><input type="radio" name="canal" value="Instagram e WhatsApp"><span class="opt-in"><strong>Instagram e WhatsApp</strong></span></label>
+            <label class="opt"><input type="radio" name="canal" value="Ainda vou começar"><span class="opt-in"><strong>Ainda vou começar</strong></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q-step" data-step="2" data-branch="pedido">
+          <legend class="q-title">Sobre o que é a sua dúvida?</legend>
+          <div class="q-options q-big">
+            <label class="opt"><input type="radio" name="duvida" value="Troca ou devolução"><span class="opt-in"><strong>Troca ou devolução</strong></span></label>
+            <label class="opt"><input type="radio" name="duvida" value="Acompanhar entrega"><span class="opt-in"><strong>Acompanhar entrega</strong></span></label>
+            <label class="opt"><input type="radio" name="duvida" value="Tamanho da peça"><span class="opt-in"><strong>Tamanho da peça</strong></span></label>
+            <label class="opt"><input type="radio" name="duvida" value="Outro assunto"><span class="opt-in"><strong>Outro assunto</strong></span></label>
+          </div>
+        </fieldset>
+
+        <!-- Etapa 3 -->
+        <fieldset class="q-step" data-step="3" data-branch="cliente">
+          <legend class="q-title">Qual peça e qual tamanho?</legend>
+          <div class="q-options q-chips">
+            <label class="opt"><input type="radio" name="peca" value="Conjunto com calça"><span class="opt-in">Conjunto com calça</span></label>
+            <label class="opt"><input type="radio" name="peca" value="Conjunto com short"><span class="opt-in">Conjunto com short</span></label>
+            <label class="opt"><input type="radio" name="peca" value="Macaquinho"><span class="opt-in">Macaquinho</span></label>
+            <label class="opt"><input type="radio" name="peca" value="Macacão"><span class="opt-in">Macacão</span></label>
+            <label class="opt"><input type="radio" name="peca" value="Blusa ou jaqueta"><span class="opt-in">Blusa ou jaqueta</span></label>
+          </div>
+          <div class="q-sizes" role="radiogroup" aria-label="Tamanho">
+            <label class="size-opt"><input type="radio" name="tamanho" value="PP"><span>PP</span></label>
+            <label class="size-opt"><input type="radio" name="tamanho" value="P"><span>P</span></label>
+            <label class="size-opt"><input type="radio" name="tamanho" value="M"><span>M</span></label>
+            <label class="size-opt"><input type="radio" name="tamanho" value="G"><span>G</span></label>
+            <label class="size-opt"><input type="radio" name="tamanho" value="GG"><span>GG</span></label>
+            <label class="size-opt size-wide"><input type="radio" name="tamanho" value="Não sei"><span>Não sei</span></label>
+          </div>
+          <p class="q-error" data-error></p>
+        </fieldset>
+        <fieldset class="q-step" data-step="3" data-branch="revenda">
+          <legend class="q-title">Quanto pensa investir no primeiro pedido?</legend>
+          <div class="q-options q-big">
+            <label class="opt"><input type="radio" name="invest" value="R$ 1.500 a R$ 3.000"><span class="opt-in"><strong>R$ 1.500 a R$ 3.000</strong></span></label>
+            <label class="opt"><input type="radio" name="invest" value="R$ 3.000 a R$ 6.000"><span class="opt-in"><strong>R$ 3.000 a R$ 6.000</strong></span></label>
+            <label class="opt"><input type="radio" name="invest" value="Acima de R$ 6.000"><span class="opt-in"><strong>Acima de R$ 6.000</strong></span></label>
+            <label class="opt"><input type="radio" name="invest" value="Ainda não sei"><span class="opt-in"><strong>Ainda não sei</strong></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q-step" data-step="3" data-branch="pedido">
+          <legend class="q-title">Tem o número do pedido em mãos?</legend>
+          <p class="q-help">Ajuda a gente a responder mais rápido. Pode deixar em branco.</p>
+          <div class="field">
+            <label for="qPedido">Número do pedido</label>
+            <input id="qPedido" name="numpedido" type="text" inputmode="numeric" placeholder="Ex.: 10234">
+          </div>
+        </fieldset>
+
+        <!-- Etapa 4 -->
+        <fieldset class="q-step" data-step="4">
+          <legend class="q-title">Para quem a gente responde?</legend>
+          <div class="field">
+            <label for="qNome">Seu nome</label>
+            <input id="qNome" name="nome" type="text" autocomplete="given-name" placeholder="Como prefere ser chamada">
+          </div>
+          <div class="field">
+            <label for="qZap">WhatsApp com DDD</label>
+            <input id="qZap" name="zap" type="tel" autocomplete="tel" inputmode="tel" placeholder="(62) 90000-0000">
+          </div>
+          <div class="field">
+            <label for="qCidade">Cidade e estado</label>
+            <input id="qCidade" name="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: Goiânia, GO">
+          </div>
+          <p class="q-error" data-error></p>
+        </fieldset>
+
+        <div class="q-nav">
+          <button type="button" class="btn btn-line" data-q-back>Voltar</button>
+          <button type="button" class="btn btn-solid" data-q-next>Continuar</button>
+        </div>
+      </form>
+
+      <div class="q-done" data-q-done hidden>
+        <h2 class="q-title" tabindex="-1" data-done-title>Treino concluído!</h2>
+        <p class="q-help" data-done-text>Abrimos o WhatsApp da Candini com as suas respostas. Se a janela não apareceu, toque no botão abaixo.</p>
+        <div class="q-done-actions">
+          <a class="btn btn-solid" data-wa-link href="#" target="_blank" rel="noopener">Abrir o WhatsApp novamente</a>
+          <button class="btn btn-line" data-q-restart>Refazer formulário</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
