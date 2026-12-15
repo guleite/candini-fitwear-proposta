@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sacola | Candini Fitwear</title>
+<meta name="theme-color" content="#310775">
+<link rel="icon" href="img/logo-candini-320.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="sacola">
+<div data-shell-top></div>
+
+<main id="conteudo" class="wrap">
+  <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Sacola</span></nav>
+  <header class="cat-hero"><div><h1>Sua sacola</h1><p data-bag-sub></p></div></header>
+
+  <div class="bag" data-bag>
+    <section aria-label="Peças na sacola"><ul class="bag-list" data-bag-list></ul></section>
+    <aside class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">Resumo</h2>
+      <div class="sum-row"><span>Subtotal</span><b data-s-sub></b></div>
+      <div class="sum-row" data-s-disc-row hidden><span>Cupom</span><b data-s-disc></b></div>
+      <div class="sum-row"><span>Frete</span><b data-s-ship>Calcule abaixo</b></div>
+      <form class="coupon" data-cep-form novalidate>
+        <label for="bagCep" class="sr-only">CEP</label>
+        <input id="bagCep" inputmode="numeric" autocomplete="postal-code" placeholder="Seu CEP" maxlength="9">
+        <button class="btn btn-line">Calcular</button>
+      </form>
+      <form class="coupon" data-coupon-form novalidate>
+        <label for="bagCoupon" class="sr-only">Cupom de desconto</label>
+        <input id="bagCoupon" placeholder="Cupom" autocomplete="off">
+        <button class="btn btn-line">Aplicar</button>
+      </form>
+      <p class="coupon-msg" data-coupon-msg aria-live="polite"></p>
+      <div class="sum-row sum-total"><span>Total</span><strong data-s-total></strong></div>
+      <p class="inst" data-s-inst></p>
+      <a class="btn btn-solid btn-block" href="checkout.html">Ir para o pagamento</a>
+      <button class="btn btn-wa btn-block" data-bag-wa>Fechar pedido pelo WhatsApp</button>
+      <p class="form-note">Frete e cupom de exemplo. Para testar o cupom, use TESTE10.</p>
+    </aside>
+  </div>
+
+  <div class="bag-empty" data-bag-empty hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <h2 class="sec-title">Sua sacola está vazia</h2>
+    <p class="sec-sub">Veja os lançamentos ou peça ajuda para escolher.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn btn-solid" href="loja.html?col=lancamentos">Ver lançamentos</a><button class="btn btn-wa" data-open-form data-profile="cliente">Pedir ajuda no WhatsApp</button></div>
+  </div>
+
+  <section class="related" aria-labelledby="sugTitle">
+    <header class="sec-head sec-head-row">
+      <h2 class="sec-title" id="sugTitle">Leve junto</h2>
+      <div class="rail-nav"><button class="round-btn" aria-label="Anteriores" data-sug-prev><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="round-btn" aria-label="Próximas" data-sug-next><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </header>
+    <div class="rail" data-sug></div>
+  </section>
+</main>
+
+<div data-shell-bottom></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/sacola.js"></script>
+</body>
+</html>

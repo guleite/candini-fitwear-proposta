@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loja | Candini Fitwear</title>
+<meta name="description" content="Conjuntos, macaquinhos, macacões e blusas fitness da Candini. Filtre por cor, tamanho, tecido e momento de treino.">
+<meta name="theme-color" content="#310775">
+<link rel="icon" href="img/logo-candini-320.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="loja">
+<div data-shell-top></div>
+
+<main id="conteudo" class="wrap">
+  <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span data-crumb>Loja</span></nav>
+  <header class="cat-hero">
+    <div>
+      <h1 data-title>Toda a loja</h1>
+      <p data-desc>Conjuntos, macaquinhos, macacões e blusas com produção própria em Goiânia.</p>
+    </div>
+  </header>
+  <nav class="cat-pills" aria-label="Categorias" data-pills></nav>
+
+  <div class="toolbar">
+    <div class="tb-left">
+      <button class="tb-btn" aria-expanded="true" aria-controls="filtros" data-filter-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        <span data-filter-label>Ocultar filtros</span><b data-filter-n hidden>0</b>
+      </button>
+      <p class="tb-count" data-count aria-live="polite"></p>
+    </div>
+    <div class="tb-right">
+      <label for="sort" class="sr-only">Ordenar por</label>
+      <select id="sort" class="sort" data-sort>
+        <option value="rel">Mais relevantes</option>
+        <option value="new">Lançamentos primeiro</option>
+        <option value="low">Menor preço</option>
+        <option value="high">Maior preço</option>
+        <option value="az">Nome, de A a Z</option>
+      </select>
+      <div class="density" role="group" aria-label="Produtos por linha">
+        <button aria-pressed="false" data-d="2" aria-label="2 por linha"><svg viewBox="0 0 18 18"><rect x="1" y="1" width="7" height="16" rx="1"/><rect x="10" y="1" width="7" height="16" rx="1"/></svg></button>
+        <button aria-pressed="true" data-d="3" aria-label="3 por linha"><svg viewBox="0 0 18 18"><rect x="0" y="1" width="5" height="16" rx="1"/><rect x="6.5" y="1" width="5" height="16" rx="1"/><rect x="13" y="1" width="5" height="16" rx="1"/></svg></button>
+        <button aria-pressed="false" data-d="4" aria-label="4 por linha"><svg viewBox="0 0 18 18"><rect x="0" y="1" width="3.6" height="16" rx="1"/><rect x="4.8" y="1" width="3.6" height="16" rx="1"/><rect x="9.6" y="1" width="3.6" height="16" rx="1"/><rect x="14.4" y="1" width="3.6" height="16" rx="1"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="shop" data-shop>
+    <aside class="filters" id="filtros" aria-label="Filtros" data-filters>
+      <div class="f-head"><h2>Filtros</h2><button class="icon-btn" aria-label="Fechar filtros" data-filter-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="f-group"><h3>Peça</h3><div data-f="cat"></div></div>
+      <div class="f-group"><h3>Coleção</h3><div data-f="col"></div></div>
+      <div class="f-group"><h3>Para que momento</h3><div data-f="mom"></div></div>
+      <div class="f-group"><h3>Cor</h3><div class="f-sw" data-f="cor"></div></div>
+      <div class="f-group"><h3>Tamanho</h3><div class="f-sizes" data-f="tam"></div></div>
+      <div class="f-group"><h3>Tecido</h3><div data-f="fab"></div></div>
+      <div class="f-group f-price"><h3>Preço</h3><output for="fPrice" data-price-out></output><label for="fPrice" class="sr-only">Preço máximo</label><input id="fPrice" type="range" min="130" max="380" step="10" value="380" data-price></div>
+      <div class="f-foot"><button class="btn btn-line" data-clear>Limpar</button><button class="btn btn-solid" data-filter-close data-see>Ver peças</button></div>
+    </aside>
+    <section aria-label="Produtos">
+      <div class="active" data-active></div>
+      <div class="grid results d3" data-results></div>
+      <div class="empty" data-empty hidden>
+        <h2>Nenhuma peça com esses filtros</h2>
+        <p>Tire um dos filtros ou fale com a gente: ajudamos a achar a peça certa.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn btn-line" data-clear>Limpar filtros</button><button class="btn btn-wa" data-open-form data-profile="cliente">Pedir ajuda no WhatsApp</button></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div data-shell-bottom></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/loja.js"></script>
+</body>
+</html>

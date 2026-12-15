@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finalizar compra | Candini Fitwear</title>
+<meta name="theme-color" content="#310775">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo-candini-320.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="checkout">
+<div data-shell-top></div>
+
+<main id="conteudo" class="wrap">
+  <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><a href="sacola.html">Sacola</a><span aria-hidden="true">/</span><span>Finalizar compra</span></nav>
+  <header class="cat-hero"><div><h1>Finalizar compra</h1></div></header>
+
+  <div class="co" data-co>
+    <section>
+      <ol class="co-steps" data-steps>
+        <li class="is-on">Seus dados</li>
+        <li>Entrega</li>
+        <li>Pagamento</li>
+      </ol>
+
+      <form class="co-panel" data-step="0" novalidate>
+        <h2>Seus dados</h2>
+        <p>Usamos para avisar sobre o pedido e a entrega.</p>
+        <div class="field"><label for="coNome">Nome completo</label><input id="coNome" autocomplete="name" required></div>
+        <div class="field-row">
+          <div class="field"><label for="coEmail">E-mail</label><input id="coEmail" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="coTel">Celular com DDD</label><input id="coTel" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        </div>
+        <p class="q-error" data-err></p>
+        <div class="co-nav"><a class="btn btn-line" href="sacola.html">Voltar para a sacola</a><button class="btn btn-solid">Continuar para a entrega</button></div>
+      </form>
+
+      <form class="co-panel" data-step="1" novalidate hidden>
+        <h2>Entrega</h2>
+        <p>Para onde enviamos as suas peças?</p>
+        <div class="field-row">
+          <div class="field"><label for="coCep">CEP</label><input id="coCep" inputmode="numeric" autocomplete="postal-code" maxlength="9" required></div>
+          <div class="field"><label for="coCidade">Cidade e estado</label><input id="coCidade" autocomplete="address-level2" required></div>
+        </div>
+        <div class="field"><label for="coRua">Endereço</label><input id="coRua" autocomplete="address-line1" required></div>
+        <div class="field-row">
+          <div class="field"><label for="coNum">Número</label><input id="coNum" inputmode="numeric" required></div>
+          <div class="field"><label for="coComp">Complemento (opcional)</label><input id="coComp" autocomplete="address-line2"></div>
+        </div>
+        <fieldset style="border:0;padding:0;margin:8px 0 0">
+          <legend style="font-weight:700">Forma de entrega</legend>
+          <div class="choice" data-ship-choice><p class="form-note">Digite o CEP para ver as opções.</p></div>
+        </fieldset>
+        <p class="q-error" data-err></p>
+        <div class="co-nav"><button type="button" class="btn btn-line" data-back>Voltar</button><button class="btn btn-solid">Continuar para o pagamento</button></div>
+      </form>
+
+      <form class="co-panel" data-step="2" novalidate hidden>
+        <h2>Pagamento</h2>
+        <p>Escolha como prefere pagar.</p>
+        <div class="choice">
+          <label><input type="radio" name="pag" value="Pix" checked><div><strong>Pix</strong><span>Aprovação na hora, com QR Code</span></div></label>
+          <label><input type="radio" name="pag" value="Cartão de crédito"><div><strong>Cartão de crédito</strong><span data-pay-inst></span></div></label>
+          <label><input type="radio" name="pag" value="Boleto"><div><strong>Boleto</strong><span>Compensação em até 2 dias úteis</span></div></label>
+        </div>
+        <p class="demo-note" style="margin-top:18px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Proposta de demonstração: nenhum dado é enviado e nada é cobrado. Na loja, o pagamento acontece no checkout seguro da Nuvemshop.</p>
+        <div class="co-nav"><button type="button" class="btn btn-line" data-back>Voltar</button><button class="btn btn-solid">Confirmar pedido</button></div>
+      </form>
+
+      <div class="co-panel" data-done hidden>
+        <div class="co-ok">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/><path d="M30 52l13 13 27-29"/></svg>
+          <h2 tabindex="-1" data-done-title>Pedido confirmado!</h2>
+          <p data-done-txt></p>
+          <p class="form-note">Este é um pedido de demonstração da proposta.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px"><a class="btn btn-solid" href="loja.html">Continuar comprando</a><button class="btn btn-wa" data-open-form data-profile="cliente" data-context="Acabei de fazer um pedido no site">Falar com a Candini</button></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="summary" aria-labelledby="coSum">
+      <h2 id="coSum">Seu pedido</h2>
+      <ul class="mini-lines" data-mini></ul>
+      <div class="sum-row"><span>Subtotal</span><b data-s-sub></b></div>
+      <div class="sum-row" data-s-disc-row hidden><span>Cupom</span><b data-s-disc></b></div>
+      <div class="sum-row"><span>Frete</span><b data-s-ship>A calcular</b></div>
+      <div class="sum-row sum-total"><span>Total</span><strong data-s-total></strong></div>
+      <p class="inst" data-s-inst></p>
+    </aside>
+  </div>
+
+  <div class="bag-empty" data-co-empty hidden>
+    <h2 class="sec-title">Sua sacola está vazia</h2>
+    <p class="sec-sub">Escolha suas peças para finalizar a compra.</p>
+    <a class="btn btn-solid" href="loja.html">Ir para a loja</a>
+  </div>
+</main>
+
+<div data-shell-bottom></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/sacola.js"></script>
+<script src="assets/js/checkout.js"></script>
+</body>
+</html>
