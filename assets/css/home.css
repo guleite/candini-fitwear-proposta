@@ -42,19 +42,21 @@
 .sr-copy .btn{align-self:flex-start}
 
 /* Controles */
-.hero-ui{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:0 var(--gut) 22px;pointer-events:none}
-.hero-tabs{display:flex;gap:6px;pointer-events:auto;background:rgba(24,18,31,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:6px}
-.hero-tabs button{position:relative;overflow:hidden;color:#fff;font-family:var(--f-title);font-size:.85rem;font-weight:500;padding:8px 16px;border-radius:999px;min-width:96px;transition:background .3s}
-.hero-tabs button[aria-selected="true"]{background:rgba(255,255,255,.14)}
-.hero-tabs button i{position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden}
+.hero-ui{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;justify-content:center;padding:0 var(--gut) 12px;pointer-events:none}
+.hero-tabs{display:flex;gap:6px;pointer-events:auto;filter:drop-shadow(0 1px 2px rgba(24,18,31,.4))}
+.hero-tabs button{position:relative;width:24px;height:20px;padding:0;transition:width .4s var(--ease)}
+.hero-tabs button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-tabs button[aria-selected="true"]{width:40px}
+.hero-tabs button i{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:rgba(255,255,255,.45);border-radius:2px;overflow:hidden}
 .hero-tabs button i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
 .hero-tabs button[aria-selected="true"] i::after{animation:prog var(--dur,6.5s) linear forwards}
 .hero.is-paused .hero-tabs button[aria-selected="true"] i::after{animation-play-state:paused}
 @keyframes prog{to{transform:scaleX(1)}}
-.hero-arrows{display:flex;gap:8px;pointer-events:auto}
-.hero-arrows button{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;transition:background .2s,transform .3s var(--ease)}
-.hero-arrows button:hover{background:#fff;transform:scale(1.06)}
-.hero-arrows svg{width:20px;height:20px;fill:none;stroke:var(--tinta);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero-arrows{position:absolute;right:var(--gut);bottom:8px;display:flex;gap:4px;pointer-events:auto;opacity:.5;transition:opacity .3s}
+.hero:hover .hero-arrows,.hero-arrows:focus-within{opacity:1}
+.hero-arrows button{width:30px;height:30px;border-radius:50%;background:rgba(24,18,31,.3);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;transition:background .2s}
+.hero-arrows button:hover{background:rgba(24,18,31,.55)}
+.hero-arrows svg{width:13px;height:13px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* ---------- Benefícios ---------- */
 .perks{border-bottom:1px solid var(--linha);background:var(--papel)}
@@ -254,10 +256,8 @@
   .sr-copy ul{justify-content:center;gap:18px}
   .sr-copy li span{font-size:1.125rem}
   .slide-resale .sr-photo{order:2}
-  .hero-ui{flex-direction:column;align-items:center;padding-bottom:16px;gap:12px}
-  .hero-tabs button{min-width:0;font-size:1.125rem;padding:8px 14px;width:44px;height:28px;color:transparent}
-  .hero-tabs button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .hero-tabs button i{left:8px;right:8px;bottom:13px}
+  .hero-ui{top:8px;bottom:auto;padding-bottom:0}
+  .hero-tabs button span{font-size:1.125rem}
   .hero-arrows{display:none}
 
   .perks ul{grid-template-columns:1fr 1fr;gap:18px 12px;padding:22px 16px}
